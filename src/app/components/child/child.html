@@ -1,0 +1,23 @@
+<h3>Child</h3>
+<p>service: <strong>{{ shared.message$ | async }}</strong></p>
+<button (click)="setHello()">Set “Hello from Child”</button>
+
+
+<p>welcome to child</p>
+
+<p>child : {{text}}</p>
+
+
+
+<input type="text" [(ngModel)]="massage" placeholder="scecend task">
+<button (click)="sendText()">Send to Parent</button>
+
+
+
+
+<h4>Child</h4>
+<input [(ngModel)]="temp" placeholder="New username">
+<button (click)="emitUsername()">Update Parent</button>
+
+
+

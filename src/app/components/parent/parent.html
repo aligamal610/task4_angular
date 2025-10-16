@@ -1,0 +1,22 @@
+
+<!-- <app-child></app-child> -->
+
+ <br>
+ <input type="text" [(ngModel)]="text" placeholder="first task">
+ <app-child [text]="text" (textChange)="messageReceived($event)"></app-child>
+
+ <h2>Parent</h2>
+<input type="text" [(ngModel)]="inputText" (ngModelChange)="onInputChange()" placeholder="third task"/>
+<p>service: <strong>{{ shared.uppercase(inputText) }}</strong></p>
+
+
+
+<p>Message from Child: {{textChange}}</p>
+
+<hr />
+<h3>Parent</h3>
+<p>Input to child: <strong>{{ username }}</strong></p>
+
+<app-child (usernameChange)="onUsernameFromChild($event)"></app-child>
+
+<p *ngIf="messageFromChild"><em>{{ messageFromChild }}</em></p>
